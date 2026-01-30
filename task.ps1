@@ -5,7 +5,7 @@ param(
     [Parameter(Mandatory=$false)]
     [string]$Project = 'FairValidation',             # e.g. SDUCoreProjects
     [Parameter(Mandatory=$false)]
-    [string]$WorkItemType = 'Task',        # e.g. Task, Bug, Product Backlog Item
+    [string]$WorkItemType = 'User Story',  # e.g. User Story, Task, Bug
     [Parameter(Mandatory=$true)]
     [string]$Title,
     [Parameter(Mandatory=$true)]
